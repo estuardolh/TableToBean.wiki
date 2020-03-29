@@ -1,18 +1,18 @@
 ## TableToBean wiki
 
-### Little example
+### An example:
 Converting a CSV file to Java Bean:
 
 ```
-python TableToBean.py input.csv
+./TableToBean.sh input.csv
 ```
 
-**input.csv** content:
+Where input.csv content is:
 ```
 'CAT','AGE','NUMBER','2','how old is cat?'
 ```
 
-Output **Cat.java**:
+And output file Cat.java will be:
 ```
 public class Cat {
 	private String age;
@@ -37,7 +37,7 @@ public class Cat {
 }
 ```
 
-Some notes:
+Extra notes:
   - Fields order is: Table name, Column name, Oracle Data type.
   - Sorted by Table name is mandatory.
   - It hasn't column's header.
