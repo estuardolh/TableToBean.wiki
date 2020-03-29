@@ -36,3 +36,9 @@ public class Cat {
 	}
 }
 ```
+
+Some notes:
+  - Fields order is: Table name, Column name, Oracle Data type.
+  - Sorted by Table name is mandatory.
+  - It hasn't column's header.
+  - Values must be quoted by single quote mark.
